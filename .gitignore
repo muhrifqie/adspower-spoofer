@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.bak
+main.min.js
+main.min.js.bak
+.venv/
+.env

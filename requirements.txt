@@ -1,0 +1,3 @@
+# AdsPower Device Spoofer - Python dependencies
+# Script ini tidak punya dependency wajib (pure stdlib).
+# File ini disediakan untuk kompatibilitas ke depan.
