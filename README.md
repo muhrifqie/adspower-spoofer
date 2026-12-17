@@ -11,7 +11,7 @@
 
 Untuk riset & edukasi tentang device fingerprinting. Gunakan hanya pada mesin milik sendiri sesuai ToS AdsPower. Risiko ditanggung pengguna.
 
-## Cara pakai
+## 🚀 Cara pakai
 
 ```bash
 cd C:\BOT\Adspower\spoof
@@ -30,7 +30,7 @@ Script akan:
 9. **Verifikasi** spoof via local API (6 sinyal cross-check)
 10. Tampilkan instruksi selanjutnya
 
-## Alur interaktif
+## 🔄 Alur interaktif
 
 ```
   AdsPower Device Spoofer
@@ -79,7 +79,7 @@ Script akan:
     → Device Anda sekarang berbeda dari hardware asli
 ```
 
-## Yang di-spoof (26 titik)
+## 🎯 Yang di-spoof (26 titik)
 
 | Sinyal | Sumber asli | Hasil |
 |--------|-------------|-------|
@@ -96,7 +96,7 @@ Script akan:
 | Windows product serial | `Win32_OperatingSystem.SerialNumber` | dinetralisasi (kosong) |
 | device_id (telemetry) | `systemInfo.uuid.os` | dari os_uuid |
 
-## Catatan teknis
+## 📝 Catatan teknis
 
 - **Target patch**: `%APPDATA%\adspower_global\cwd_global\lib\main.min.js` (runtime, bukan asar).
 - **Aman**: asar integrity check AdsPower tidak diaktifkan.
@@ -106,7 +106,7 @@ Script akan:
 - **Identity random setiap run** — tiap jalankan script = device baru. (Tidak ada seed/opsi multi-akun di versi ini, pure satu-tombol).
 - **Yang TIDAK di-spoof**: IP/Geo (server-side, perlu proxy) dan `c_id` (di bundle web frontend).
 
-## File
+## 📁 File
 
 ```
 C:\BOT\Adspower\spoof\
